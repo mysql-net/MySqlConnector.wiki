@@ -1,1 +1,1 @@
-[Concurrency Benchmark Results](/Concurrency-Benchmark-Results)
+[Concurrency Benchmark Results](Concurrency-Benchmark-Results)
