@@ -2,9 +2,9 @@
 
 `MySqlConnection.GetSchema` supports a limited number of the schemas returned by Connector/NET.
 
-* `MetaDataCollections` -- information about available schemas
-* `DataTypes` -- information about available data types
-* `Procedures` -- information about stored procedures
+* `MetaDataCollections`—information about available schemas
+* `DataTypes`—information about available data types; see [[details|DataTypes Schema Collection]]
+* `Procedures`—information about stored procedures
 
 The `GetSchema(string, string[])` overload that specifies restrictions is not supported.
 
